@@ -1,0 +1,12 @@
+# Netlify — Next.js 16 (zero-config via OpenNext adapter)
+# https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Set in Netlify UI → Site configuration → Environment variables:
+#   STRIPE_SECRET_KEY       (when ready for payments)
+#   NEXT_PUBLIC_SITE_URL    https://your-site.netlify.app or custom domain
