@@ -5,6 +5,8 @@
   --lpm-accent: hsl(48.06 98.14% 57.84%);
   --lpm-accent-hover: hsl(48.06 98.14% 50%);
   --lpm-light-accent: hsl(31 70% 48%);
+  /* Darker gold for text on bright hero imagery — same hue family as accent */
+  --accent-on-image: hsl(36 78% 34%);
   --lpm-dark: hsl(220 2.56% 22.94%);
   --lpm-black: hsl(0 0% 0%);
   --lpm-white: hsl(0 0% 100%);
@@ -47,6 +49,7 @@
   --color-surface: var(--surface);
   --color-elevated: var(--surface-elevated);
   --color-accent: var(--accent);
+  --color-accent-on-image: var(--accent-on-image);
   --color-muted: var(--muted);
   --color-light-accent: var(--lpm-light-accent);
   --color-border-subtle: var(--border-subtle);
@@ -155,8 +158,8 @@ h4 {
 .hero-overlay {
   background: linear-gradient(
     to bottom,
-    hsl(220 3% 23% / 0.45) 0%,
-    hsl(220 3% 23% / 0.28) 45%,
+    hsl(220 3% 23% / 0.35) 0%,
+    hsl(220 3% 23% / 0.18) 50%,
     var(--background) 100%
   );
 }
@@ -201,6 +204,31 @@ h4 {
 }
 
 .pillar-divider {
-  color: var(--accent);
   letter-spacing: 0.35em;
+}
+
+/* Frosted panel — readable copy on bright hero photography */
+.hero-copy-panel {
+  background: hsl(40 25% 98% / 0.32);
+  backdrop-filter: blur(28px) saturate(1.15);
+  -webkit-backdrop-filter: blur(28px) saturate(1.15);
+  border: 1px solid hsl(40 14% 86% / 0.4);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px hsl(220 15% 20% / 0.06);
+  padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.5rem, 5vw, 3.25rem);
+}
+
+.hero-eyebrow {
+  color: hsl(28 68% 32%);
+  font-weight: 700;
+  text-shadow:
+    0 0 12px hsl(40 30% 98% / 0.95),
+    0 1px 2px hsl(40 30% 98% / 0.7);
+}
+
+.hero-pillars {
+  color: hsl(220 8% 28%);
+  text-shadow:
+    0 0 10px hsl(40 30% 98% / 0.9),
+    0 1px 1px hsl(40 30% 98% / 0.65);
 }

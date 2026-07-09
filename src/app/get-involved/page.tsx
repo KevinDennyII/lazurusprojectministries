@@ -56,12 +56,13 @@ export default function GetInvolvedPage() {
 
       <Section dark>
         <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
+          <div className="overflow-hidden rounded-xl">
             <Image
               src="/images/get-involved-2.png"
-              alt="Mentorship and community"
-              fill
-              className="object-cover"
+              alt="Join a cohort, host an event at your church, or partner with Lazarus Project Ministries"
+              width={1500}
+              height={870}
+              className="h-auto w-full"
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
           </div>

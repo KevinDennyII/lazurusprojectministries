@@ -16,35 +16,40 @@ export function Hero() {
       <div className="hero-overlay absolute inset-0" />
       <div className="grain-overlay absolute inset-0" />
 
-      <div className="relative z-10 mx-auto max-w-4xl px-4 py-24 text-center sm:px-6">
-        <p className="animate-fade-up text-sm font-semibold tracking-[0.3em] text-accent uppercase">
-          A Father–Son Journey
-        </p>
-        <h1 className="animate-fade-up mt-4 text-display font-bold text-on-dark" style={{ animationDelay: "100ms" }}>
-          Into Biblical Manhood
-        </h1>
-        <p
-          className="pillar-divider animate-fade-up mt-8 text-sm font-bold sm:text-base"
-          style={{ animationDelay: "200ms" }}
-        >
-          {SITE.pillars.join(" • ").toUpperCase()}
-        </p>
-        <div
-          className="animate-fade-up mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
-          style={{ animationDelay: "300ms" }}
-        >
-          <Link
-            href="/resources"
-            className="inline-flex items-center justify-center rounded-md bg-accent px-8 py-3 text-sm font-bold tracking-widest text-black uppercase transition-all hover:bg-accent/90 shadow-[var(--shadow-glow)]"
+      <div className="relative z-10 mx-auto max-w-4xl px-4 py-24 sm:px-6">
+        <div className="hero-copy-panel mx-auto max-w-3xl text-center">
+          <p className="hero-eyebrow animate-fade-up text-sm tracking-[0.3em] uppercase">
+            A Father–Son Journey
+          </p>
+          <h1
+            className="animate-fade-up mt-4 text-display font-bold text-foreground"
+            style={{ animationDelay: "100ms" }}
           >
-            Explore Resources
-          </Link>
-          <Link
-            href="/coffee"
-            className="inline-flex items-center justify-center rounded-md border border-accent/40 px-8 py-3 text-sm font-bold tracking-widest text-accent uppercase transition-all hover:bg-accent/10"
+            Into Biblical Manhood
+          </h1>
+          <p
+            className="hero-pillars pillar-divider animate-fade-up mt-8 text-sm font-bold sm:text-base"
+            style={{ animationDelay: "200ms" }}
           >
-            Discover Our Coffee
-          </Link>
+            {SITE.pillars.join(" • ").toUpperCase()}
+          </p>
+          <div
+            className="animate-fade-up mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
+            style={{ animationDelay: "300ms" }}
+          >
+            <Link
+              href="/resources"
+              className="inline-flex items-center justify-center rounded-md bg-accent px-8 py-3 text-sm font-bold tracking-widest text-black uppercase transition-all hover:bg-accent/90 shadow-[var(--shadow-glow)]"
+            >
+              Explore Resources
+            </Link>
+            <Link
+              href="/coffee"
+              className="inline-flex items-center justify-center rounded-md border border-foreground/20 bg-elevated px-8 py-3 text-sm font-bold tracking-widest text-foreground uppercase transition-all hover:border-foreground/35 hover:bg-surface"
+            >
+              Discover Our Coffee
+            </Link>
+          </div>
         </div>
       </div>
     </section>

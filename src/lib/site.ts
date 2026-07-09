@@ -18,7 +18,7 @@ export const NAV_LINKS = [
 export type Pillar = (typeof SITE.pillars)[number];
 
 /** Pages where the header overlays a full-bleed hero image */
-export const HERO_OVERLAY_PATHS = ["/", "/coffee"] as const;
+export const HERO_OVERLAY_PATHS = ["/"] as const;
 
 export function isHeroOverlayPath(pathname: string): boolean {
   return HERO_OVERLAY_PATHS.some(
