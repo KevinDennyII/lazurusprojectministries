@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 
 export function Hero() {
   return (
-    <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden">
+    <section className="hero-under-header relative flex min-h-[92vh] items-center justify-center overflow-hidden">
       <Image
         src="/images/website-background.png"
         alt=""
@@ -13,14 +13,14 @@ export function Hero() {
         className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black" />
+      <div className="hero-overlay absolute inset-0" />
       <div className="grain-overlay absolute inset-0" />
 
       <div className="relative z-10 mx-auto max-w-4xl px-4 py-24 text-center sm:px-6">
         <p className="animate-fade-up text-sm font-semibold tracking-[0.3em] text-accent uppercase">
           A Father–Son Journey
         </p>
-        <h1 className="animate-fade-up mt-4 text-display font-bold text-white" style={{ animationDelay: "100ms" }}>
+        <h1 className="animate-fade-up mt-4 text-display font-bold text-on-dark" style={{ animationDelay: "100ms" }}>
           Into Biblical Manhood
         </h1>
         <p

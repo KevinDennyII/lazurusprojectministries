@@ -18,7 +18,26 @@ download() {
   fi
 }
 
-download "logo.png" "532cbf60-e204-4505-b948-93bdbb45bead/LPM+White+Logo.png?format=1500w"
+# Logo — Squarespace serves WebP with a baked-in black background; convert to transparent PNG
+if [[ ! -f "$OUT/logo.png" ]]; then
+  echo "Downloading logo..."
+  curl -fsSL "$BASE/532cbf60-e204-4505-b948-93bdbb45bead/LPM+White+Logo.png?format=1500w" -o "$OUT/logo-source.webp"
+  if command -v magick >/dev/null 2>&1; then
+    echo "Creating transparent logo.png..."
+    magick "$OUT/logo-source.webp" -alpha off \
+      \( "$OUT/logo-source.webp" -alpha off -colorspace gray \) \
+      -compose CopyOpacity -composite \
+      -trim +repage \
+      PNG32:"$OUT/logo.png"
+    rm -f "$OUT/logo-source.webp"
+  else
+    mv "$OUT/logo-source.webp" "$OUT/logo.png"
+    echo "Warning: ImageMagick not found — logo may retain black background"
+  fi
+else
+  echo "Skipping logo.png (exists)"
+fi
+
 download "website-background.png" "5eddde92-9c6b-41b4-ad3f-ae30ac0b1d06/website+background.png?format=1500w"
 download "four-pillars.png" "3a554b97-a5a9-45d3-9ccb-7480bb9d1472/4+Pillars.png?format=1000w"
 download "creed.png" "f6b41c18-b1de-4131-9004-961eb61a1116/Creed.png?format=750w"

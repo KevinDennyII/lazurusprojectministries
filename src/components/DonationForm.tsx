@@ -92,7 +92,7 @@ export function DonationForm() {
   });
 
   return (
-    <div className="rounded-xl border border-white/10 bg-surface p-6 sm:p-8">
+    <div className="card rounded-xl p-6 sm:p-8">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {DONATION_PRESETS.map((preset) => (
           <button
@@ -104,7 +104,7 @@ export function DonationForm() {
             className={`rounded-lg border px-4 py-3 text-center font-semibold transition-all ${
               isPresetSelected(state.selection, preset)
                 ? "border-accent bg-accent/15 text-accent"
-                : "border-white/10 text-white/80 hover:border-accent/40"
+                : "border-border-subtle text-foreground/80 hover:border-accent/40"
             }`}
           >
             {formatCents(preset)}
@@ -133,13 +133,13 @@ export function DonationForm() {
             onChange={(e) =>
               dispatch({ type: "set-custom", input: e.target.value })
             }
-            className="w-full rounded-lg border border-white/10 bg-black/40 py-3 pl-8 pr-4 text-white placeholder:text-muted focus:border-accent focus:outline-none"
+            className="w-full rounded-lg border border-border-subtle bg-input-bg py-3 pl-8 pr-4 text-foreground placeholder:text-muted focus:border-accent focus:outline-none"
           />
         </div>
       </div>
 
       <fieldset className="mt-6">
-        <legend className="mb-3 text-sm font-semibold tracking-wide text-white/80">
+        <legend className="mb-3 text-sm font-semibold tracking-wide text-foreground/80">
           Donation Frequency
         </legend>
         <div className="flex flex-wrap gap-2">
@@ -149,7 +149,7 @@ export function DonationForm() {
               className={`cursor-pointer rounded-full border px-4 py-2 text-sm transition-all ${
                 state.frequency === value
                   ? "border-accent bg-accent/15 text-accent"
-                  : "border-white/10 text-white/70 hover:border-accent/30"
+                  : "border-border-subtle text-foreground/70 hover:border-accent/30"
               }`}
             >
               <input
@@ -173,7 +173,7 @@ export function DonationForm() {
           type="checkbox"
           checked={state.coverFees}
           onChange={() => dispatch({ type: "toggle-fees" })}
-          className="h-4 w-4 rounded border-white/20 accent-[var(--accent)]"
+          className="h-4 w-4 rounded border-border-subtle accent-[var(--accent)]"
         />
         <span className="text-sm text-muted">
           Cover the 3% processing fee so 100% supports the mission
@@ -182,7 +182,7 @@ export function DonationForm() {
 
       {error && (
         <p
-          className="mt-4 rounded-md bg-red-500/10 px-4 py-3 text-sm text-red-400"
+          className="mt-4 rounded-md bg-red-50 px-4 py-3 text-sm text-red-700"
           role="alert"
         >
           {error}

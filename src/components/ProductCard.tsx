@@ -23,8 +23,8 @@ export function ProductCard({ product }: ProductCardProps) {
   });
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-xl border border-white/10 bg-surface transition-all hover:border-accent/30 hover:shadow-[var(--shadow-glow)]">
-      <div className="relative aspect-[3/4] overflow-hidden bg-black/40">
+    <article className="group card flex flex-col overflow-hidden rounded-xl transition-all hover:border-accent/30 hover:shadow-[var(--shadow-glow)]">
+      <div className="relative aspect-[3/4] overflow-hidden bg-surface">
         <Image
           src={product.image}
           alt={product.name}
@@ -34,7 +34,7 @@ export function ProductCard({ product }: ProductCardProps) {
         />
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-lg font-bold text-white">{product.name}</h3>
+        <h3 className="text-lg font-bold text-foreground">{product.name}</h3>
         <p className="mt-2 flex-1 text-sm text-muted">{product.description}</p>
         <div className="mt-4 flex items-center justify-between">
           <span className="text-xl font-bold text-accent">
@@ -51,7 +51,7 @@ export function ProductCard({ product }: ProductCardProps) {
           </Button>
         </div>
         {error && (
-          <p className="mt-2 text-xs text-red-400" role="alert">
+          <p className="mt-2 text-xs text-red-600" role="alert">
             {error}
           </p>
         )}

@@ -20,7 +20,7 @@ export function ShopAlerts() {
   if (params.get("canceled") === "true") {
     return (
       <div
-        className="mt-6 rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-sm text-muted"
+        className="mt-6 rounded-lg border border-border-subtle bg-surface px-4 py-3 text-sm text-muted"
         role="status"
       >
         Checkout was canceled. You can try again whenever you are ready.

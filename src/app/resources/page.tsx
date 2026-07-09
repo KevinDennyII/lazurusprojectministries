@@ -18,9 +18,9 @@ const STATUS_ORDER: ResourceStatus[] = [
 export default function ResourcesPage() {
   return (
     <>
-      <section className="border-b border-white/10 bg-surface py-16 sm:py-20">
+      <section className="border-b border-border-subtle bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <h1 className="text-headline text-white">Discipleship Resources</h1>
+          <h1 className="text-headline text-foreground">Discipleship Resources</h1>
           <p className="mx-auto mt-4 max-w-2xl text-subhead text-muted">
             Practical, Christ-centered resources designed to equip believers,
             strengthen families, and support the ministry of the local church.

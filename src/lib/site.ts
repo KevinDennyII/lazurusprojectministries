@@ -16,3 +16,12 @@ export const NAV_LINKS = [
 ] as const;
 
 export type Pillar = (typeof SITE.pillars)[number];
+
+/** Pages where the header overlays a full-bleed hero image */
+export const HERO_OVERLAY_PATHS = ["/", "/coffee"] as const;
+
+export function isHeroOverlayPath(pathname: string): boolean {
+  return HERO_OVERLAY_PATHS.some(
+    (path) => path === pathname || (path !== "/" && pathname.startsWith(path)),
+  );
+}

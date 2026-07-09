@@ -31,7 +31,7 @@ export function CommitmentCards() {
           className="animate-fade-up text-center"
           style={{ animationDelay: `${index * 150}ms` }}
         >
-          <div className="relative mx-auto aspect-square max-w-[280px] overflow-hidden rounded-full border-2 border-accent/30 bg-surface p-4 shadow-[var(--shadow-glow)]">
+          <div className="relative mx-auto aspect-square max-w-[280px] overflow-hidden rounded-full border-2 border-accent/40 bg-surface p-4 shadow-[var(--shadow-soft)]">
             <Image
               src={item.image}
               alt={item.title}

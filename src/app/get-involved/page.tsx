@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Button } from "@/components/Button";
+import { GetInvolvedHero } from "@/components/GetInvolvedHero";
 import { Section } from "@/components/Section";
 import { SITE } from "@/lib/site";
 
@@ -36,31 +37,14 @@ const waysToServe = [
 export default function GetInvolvedPage() {
   return (
     <>
-      <section className="relative flex min-h-[50vh] items-end overflow-hidden">
-        <Image
-          src="/images/get-involved-1.png"
-          alt="Father and son on a journey"
-          fill
-          className="object-cover"
-          priority
-          sizes="100vw"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent" />
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
-          <h1 className="text-headline text-white">Get Involved</h1>
-          <p className="mt-4 max-w-xl text-lg text-white/80">
-            Join us in raising a generation of young men who lead with courage,
-            discipline, faith, and integrity.
-          </p>
-        </div>
-      </section>
+      <GetInvolvedHero />
 
       <Section title="Ways to Serve">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {waysToServe.map((way, index) => (
             <article
               key={way.title}
-              className="animate-fade-up rounded-xl border border-white/10 bg-surface p-6"
+              className="animate-fade-up card rounded-xl p-6"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <h3 className="text-lg font-bold text-accent">{way.title}</h3>
@@ -82,7 +66,7 @@ export default function GetInvolvedPage() {
             />
           </div>
           <div>
-            <h2 className="text-headline text-white">Start the Conversation</h2>
+            <h2 className="text-headline text-foreground">Start the Conversation</h2>
             <p className="mt-4 text-muted">
               Whether you are a father ready to begin the journey with your son,
               a church leader looking to equip your congregation, or a

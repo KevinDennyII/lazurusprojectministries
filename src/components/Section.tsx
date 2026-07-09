@@ -24,7 +24,7 @@ export function Section({
         {(title || subtitle) && (
           <header className="mb-12 text-center">
             {title && (
-              <h2 className="text-headline text-white">{title}</h2>
+              <h2 className="text-headline text-foreground">{title}</h2>
             )}
             {subtitle && (
               <p className="mx-auto mt-4 max-w-2xl text-subhead text-muted">

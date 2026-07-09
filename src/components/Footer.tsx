@@ -5,14 +5,14 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-surface">
+    <footer className="border-t border-on-dark/15 bg-footer text-on-dark">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <h2 className="text-sm font-bold tracking-widest text-accent">
               Follow The Journey
             </h2>
-            <p className="mt-3 text-sm text-muted">
+            <p className="mt-3 text-sm text-on-dark/70">
               Connect with us on social media for updates, encouragement, and
               resources.
             </p>
@@ -21,7 +21,7 @@ export function Footer() {
                 href="https://www.facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/60 transition-colors hover:text-accent"
+                className="text-on-dark/60 transition-colors hover:text-accent"
                 aria-label="Facebook"
               >
                 <SocialIcon type="facebook" />
@@ -30,7 +30,7 @@ export function Footer() {
                 href="https://www.instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/60 transition-colors hover:text-accent"
+                className="text-on-dark/60 transition-colors hover:text-accent"
                 aria-label="Instagram"
               >
                 <SocialIcon type="instagram" />
@@ -42,10 +42,10 @@ export function Footer() {
             <h2 className="text-sm font-bold tracking-widest text-accent">
               Contact
             </h2>
-            <address className="mt-3 not-italic text-sm text-muted">
+            <address className="mt-3 not-italic text-sm text-on-dark/70">
               <a
                 href={`mailto:${SITE.email}`}
-                className="text-white/80 transition-colors hover:text-accent"
+                className="text-on-dark/90 transition-colors hover:text-accent"
               >
                 {SITE.email}
               </a>
@@ -58,7 +58,7 @@ export function Footer() {
             <h2 className="text-sm font-bold tracking-widest text-accent">
               {SITE.pillars.join(" • ")}
             </h2>
-            <p className="mt-3 text-sm text-muted">
+            <p className="mt-3 text-sm text-on-dark/70">
               Equipping fathers to lead their sons toward biblical manhood and a
               life rooted in Christ.
             </p>
@@ -71,7 +71,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-muted">
+        <div className="mt-10 border-t border-on-dark/15 pt-6 text-center text-xs text-on-dark/50">
           © {year} Lazarus Project Ministries. All rights reserved.
         </div>
       </div>

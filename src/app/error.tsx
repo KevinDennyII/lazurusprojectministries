@@ -16,7 +16,7 @@ export default function ErrorPage({ error, reset }: ErrorProps) {
 
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
-      <h1 className="text-headline text-white">Something went wrong</h1>
+      <h1 className="text-headline text-foreground">Something went wrong</h1>
       <p className="mt-4 max-w-md text-muted">
         We hit an unexpected error. Please try again, or contact us if the
         problem persists.

@@ -40,7 +40,7 @@ export default function CoffeePage() {
 
       <Section>
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="text-headline text-white">
+          <h2 className="text-headline text-foreground">
             More Than a Morning Ritual
           </h2>
           <p className="mt-4 text-muted">

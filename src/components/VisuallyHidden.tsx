@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 interface VisuallyHiddenProps {
   children: ReactNode;
-  as?: "span" | "label";
+  as?: "span" | "label" | "h1";
   htmlFor?: string;
 }
 

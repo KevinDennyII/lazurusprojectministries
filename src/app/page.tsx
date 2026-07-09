@@ -25,7 +25,7 @@ export default function HomePage() {
             biblical manhood, many young men are searching for purpose,
             direction, and truth.
           </p>
-          <p className="text-lg font-semibold text-white">
+          <p className="text-lg font-semibold text-foreground">
             The Lazarus Project exists to answer that need.
           </p>
           <p>
