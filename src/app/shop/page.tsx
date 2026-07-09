@@ -16,7 +16,7 @@ export default function ShopPage() {
     <>
       <ShopHero />
 
-      <Section title="Guidebooks & Resources">
+      <Section eyebrow="Guidebooks" title="Guidebooks & Resources">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {SHOP_PRODUCTS.map((product) => (
             <ProductCard key={product.id} product={product} />
@@ -25,12 +25,15 @@ export default function ShopPage() {
       </Section>
 
       <Section
+        eyebrow="Give"
         title="Support the Mission"
         subtitle="Give a one-time or recurring gift to fuel discipleship resources and mentorship."
         dark
       >
         <div className="mx-auto max-w-xl">
-          <DonationForm />
+          <div className="card rounded-2xl p-8 sm:p-10">
+            <DonationForm />
+          </div>
         </div>
       </Section>
     </>

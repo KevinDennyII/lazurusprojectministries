@@ -39,24 +39,25 @@ export default function GetInvolvedPage() {
     <>
       <GetInvolvedHero />
 
-      <Section title="Ways to Serve">
+      <Section eyebrow="Serve" title="Ways to Serve">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {waysToServe.map((way, index) => (
             <article
               key={way.title}
-              className="animate-fade-up card rounded-xl p-6"
+              className="card card-interactive animate-fade-up rounded-2xl p-7"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              <h3 className="text-lg font-bold text-accent">{way.title}</h3>
-              <p className="mt-3 text-sm text-muted">{way.description}</p>
+              <span className="pillar-chip">{String(index + 1).padStart(2, "0")}</span>
+              <h3 className="mt-4 text-lg font-bold text-light-accent">{way.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted">{way.description}</p>
             </article>
           ))}
         </div>
       </Section>
 
-      <Section dark>
+      <Section dark align="left">
         <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="overflow-hidden rounded-xl">
+          <div className="card overflow-hidden rounded-2xl">
             <Image
               src="/images/get-involved-2.png"
               alt="Join a cohort, host an event at your church, or partner with Lazarus Project Ministries"
@@ -67,8 +68,10 @@ export default function GetInvolvedPage() {
             />
           </div>
           <div>
-            <h2 className="text-headline text-foreground">Start the Conversation</h2>
-            <p className="mt-4 text-muted">
+            <p className="text-eyebrow">Take Action</p>
+            <h2 className="mt-3 text-headline text-foreground">Start the Conversation</h2>
+            <div className="gold-rule mt-5" aria-hidden />
+            <p className="mt-6 text-muted">
               Whether you are a father ready to begin the journey with your son,
               a church leader looking to equip your congregation, or a
               supporter who believes in this mission — we would love to hear from

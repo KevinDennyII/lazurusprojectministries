@@ -25,8 +25,9 @@ export type ButtonProps = ButtonAsButton | ButtonAsLink;
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-accent text-black hover:bg-accent/90 shadow-[var(--shadow-glow)]",
-  secondary: "border border-accent/40 text-accent hover:bg-accent/10",
+    "bg-accent text-black hover:bg-accent/90 shadow-[var(--shadow-glow)] hover:shadow-[var(--shadow-elevated)]",
+  secondary:
+    "border border-foreground/15 bg-elevated text-foreground hover:border-foreground/30 hover:bg-surface",
   ghost: "text-foreground/75 hover:text-accent hover:bg-surface",
 };
 
@@ -43,7 +44,7 @@ export const Button = forwardRef<
   ref,
 ) {
   const base =
-    "inline-flex items-center justify-center rounded-md px-6 py-3 text-sm font-bold tracking-widest uppercase transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:cursor-not-allowed";
+    "inline-flex items-center justify-center rounded-full px-7 py-3 text-sm font-bold tracking-widest uppercase transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98]";
 
   const classes = `${base} ${variantStyles[variant]} ${className}`;
 

@@ -31,6 +31,11 @@ export function useAsyncAction<TBody>({
         body: JSON.stringify(buildBody()),
       });
 
+      const contentType = response.headers.get("content-type") ?? "";
+      if (!contentType.includes("application/json")) {
+        throw new Error("Unexpected server response. Please try again.");
+      }
+
       const data = await response.json();
 
       if (!response.ok) {

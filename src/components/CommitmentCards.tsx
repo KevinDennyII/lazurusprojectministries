@@ -28,25 +28,25 @@ export function CommitmentCards() {
       {commitments.map((item, index) => (
         <article
           key={item.title}
-          className="animate-fade-up text-center"
+          className="card card-interactive animate-fade-up rounded-2xl p-8 text-center"
           style={{ animationDelay: `${index * 150}ms` }}
         >
-          <div className="relative mx-auto aspect-square max-w-[280px] overflow-hidden rounded-full border-2 border-accent/40 bg-surface p-4 shadow-[var(--shadow-soft)]">
+          <div className="relative mx-auto aspect-square max-w-[220px] overflow-hidden rounded-full border border-accent/25 bg-surface p-4">
             <Image
               src={item.image}
               alt={item.title}
               fill
-              className="object-contain p-6"
-              sizes="280px"
+              className="object-contain p-5"
+              sizes="220px"
             />
           </div>
-          <h3 className="mt-6 text-xl font-bold text-accent">{item.title}</h3>
+          <h3 className="mt-6 text-xl font-bold text-light-accent">{item.title}</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted">
             {item.description}
           </p>
         </article>
       ))}
-      <div className="col-span-full mt-4 text-center">
+      <div className="col-span-full mt-2 text-center">
         <Button href="/shop">Your Journey Starts Here</Button>
       </div>
     </div>

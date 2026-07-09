@@ -43,7 +43,7 @@ export function CoffeeNotifyForm() {
         placeholder="your@email.com"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        className="flex-1 rounded-lg border border-border-subtle bg-input-bg px-4 py-3 text-foreground placeholder:text-muted focus:border-accent focus:outline-none"
+        className="input-field flex-1"
       />
       <Button type="submit">Notify Me</Button>
     </form>

@@ -1,5 +1,6 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
+import { readJsonBody } from "@/lib/api";
 import { getSiteUrl, getStripe, isStripeConfigured } from "@/lib/stripe";
 import { applyFeeCoverage, donationSchema } from "@/lib/validation";
 
@@ -25,8 +26,12 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const body = await request.json();
-    const parsed = donationSchema.safeParse(body);
+    const bodyResult = await readJsonBody(request);
+    if (!bodyResult.ok) {
+      return bodyResult.response;
+    }
+
+    const parsed = donationSchema.safeParse(bodyResult.data);
 
     if (!parsed.success) {
       return NextResponse.json(

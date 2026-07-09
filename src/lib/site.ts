@@ -25,3 +25,7 @@ export function isHeroOverlayPath(pathname: string): boolean {
     (path) => path === pathname || (path !== "/" && pathname.startsWith(path)),
   );
 }
+
+export function isNavLinkActive(pathname: string, href: string): boolean {
+  return href === "/" ? pathname === "/" : pathname.startsWith(href);
+}

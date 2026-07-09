@@ -92,7 +92,7 @@ export function DonationForm() {
   });
 
   return (
-    <div className="card rounded-xl p-6 sm:p-8">
+    <>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {DONATION_PRESETS.map((preset) => (
           <button
@@ -133,7 +133,7 @@ export function DonationForm() {
             onChange={(e) =>
               dispatch({ type: "set-custom", input: e.target.value })
             }
-            className="w-full rounded-lg border border-border-subtle bg-input-bg py-3 pl-8 pr-4 text-foreground placeholder:text-muted focus:border-accent focus:outline-none"
+            className="input-field w-full py-3 pl-8 pr-4"
           />
         </div>
       </div>
@@ -199,6 +199,6 @@ export function DonationForm() {
           ? "Processing..."
           : `Donate ${formatCents(displayCents)}`}
       </Button>
-    </div>
+    </>
   );
 }

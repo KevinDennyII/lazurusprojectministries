@@ -9,7 +9,7 @@ interface CoffeeCardProps {
 export function CoffeeCard({ roast, index }: CoffeeCardProps) {
   return (
     <article
-      className="group animate-fade-up card overflow-hidden rounded-xl transition-all hover:border-accent/40 hover:shadow-[var(--shadow-glow)]"
+      className="group animate-fade-up card card-interactive overflow-hidden rounded-2xl"
       style={{ animationDelay: `${index * 100}ms` }}
     >
       <div className="relative aspect-square overflow-hidden bg-surface">

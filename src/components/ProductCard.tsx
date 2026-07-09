@@ -23,7 +23,7 @@ export function ProductCard({ product }: ProductCardProps) {
   });
 
   return (
-    <article className="group card flex flex-col overflow-hidden rounded-xl transition-all hover:border-accent/30 hover:shadow-[var(--shadow-glow)]">
+    <article className="group card card-interactive flex flex-col overflow-hidden rounded-2xl">
       <div className="relative aspect-[3/4] overflow-hidden bg-surface">
         <Image
           src={product.image}

@@ -14,7 +14,7 @@ const statusColors: Record<Resource["status"], string> = {
 
 export function ResourceCard({ resource }: ResourceCardProps) {
   return (
-    <article className="group card flex flex-col overflow-hidden rounded-xl transition-all hover:border-accent/30">
+    <article className="group card card-interactive flex flex-col overflow-hidden rounded-2xl">
       <div className="relative aspect-[3/4] overflow-hidden bg-surface">
         <Image
           src={resource.image}

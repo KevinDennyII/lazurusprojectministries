@@ -64,6 +64,16 @@ Open [http://localhost:3000](http://localhost:3000).
 
 **Full walkthrough:** see [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) for local setup, Stripe, deployment, and coffee waitlist integration.
 
+## Cleanup Script
+
+Run the full health check anytime (lint, build, security scans):
+
+```bash
+npm run cleanup
+```
+
+This applies principles from [Joy of React](https://courses.joshwcomeau.com/joy-of-react) / [CSS for JS Devs](https://www.joshwcomeau.com/css-for-js-devs/), *Clean Code*, *The Pragmatic Programmer*, and [Steve Gibson](https://www.grc.com/) security guidance. See [docs/CLEANUP.md](docs/CLEANUP.md) for details.
+
 ## Stripe Setup
 
 1. Create a [Stripe account](https://dashboard.stripe.com/register)
