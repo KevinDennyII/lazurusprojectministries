@@ -22,10 +22,7 @@
   --on-dark-muted: hsl(40 15% 88%);
   --accent: var(--lpm-accent);
 
-  /* 3D letter extrusion — muted depth (gold → warm grey → charcoal ink) */
-  --block-extrude-1: hsl(47 32% 54%);
-  --block-extrude-2: hsl(42 12% 46%);
-  --block-extrude-edge: hsl(220 6% 30%);
+  /* Block letter outline */
   --block-stroke: hsl(220 8% 28%);
 
   --space-xs: 0.5rem;
@@ -253,7 +250,7 @@ h4 {
   margin: 0;
 }
 
-/* 3D block letters — gold face, natural muted depth */
+/* Block letters — gold face with charcoal outline (no extrusion shadow) */
 .block-3d-text {
   display: inline-flex;
   flex-wrap: wrap;
@@ -261,7 +258,7 @@ h4 {
   justify-content: center;
   gap: 0.06em;
   line-height: 1;
-  padding: 0.05em 0.2em 0.28em 0.05em;
+  padding: 0;
 }
 
 .block-3d-text--eyebrow {
@@ -293,16 +290,6 @@ h4 {
   color: var(--lpm-accent);
   -webkit-text-stroke: 1.25px var(--block-stroke);
   paint-order: stroke fill;
-  text-shadow:
-    1px 1px 0 var(--block-extrude-1),
-    2px 2px 0 var(--block-extrude-2),
-    3px 3px 0 var(--block-extrude-edge);
-}
-
-.block-3d-text--pillars .block-3d-letter {
-  text-shadow:
-    1px 1px 0 var(--block-extrude-1),
-    2px 2px 0 var(--block-extrude-edge);
 }
 
 .pillar-divider {
